@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LM Autopeças</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="topo">
+    <div class="topo-conteudo">
+      <!-- LOGO PEQUENA + NOME (o arquivo precisa estar em logos/logo.png) -->
+      <a class="logo" href="#" aria-label="LM Autopeças">
+        <img src="logos/logo.png" alt="">
+        <span>LM Autopeças</span>
+      </a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="#">Comprar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pagina">
+    <nav class="migalhas" aria-label="Você está aqui">Início / Carros usados / Santos</nav>
+    <h1>Precisando de peças automotivas?</h1>
+
+    <div class="marcas" id="marcas" aria-label="Escolha a marca"></div>
+
+    <div class="colunas">
+
+      <aside class="filtros" aria-label="Filtros">
+        <h2>Filtros</h2>
+
+        <div class="campo">
+          <label for="fBusca">Marca ou modelo</label>
+          <input id="fBusca" type="search" placeholder="Ex.: Onix, Fusca">
+        </div>
+
+        <div class="campo">
+          <label for="fMarca">Marca</label>
+          <select id="fMarca"></select>
+        </div>
+
+        <div class="campo">
+          <label for="fCidade">Localização</label>
+          <select id="fCidade"></select>
+        </div>
+
+        <div class="campo">
+          <label for="fAno">Ano a partir de</label>
+          <input id="fAno" type="number" min="1900" max="2100" placeholder="Ex.: 2018">
+        </div>
+
+        <div class="campo">
+          <label for="fKm">Quilometragem até</label>
+          <input id="fKm" type="number" min="0" step="5000" placeholder="Ex.: 60000">
+        </div>
+
+        <label class="campo-check">
+          <input id="fFipe" type="checkbox">
+          Abaixo da Fipe
+        </label>
+
+        <button class="btn btn-claro" id="btnLimpar" type="button">Limpar filtros</button>
+      </aside>
+
+      <section class="resultados" aria-label="Resultados">
+        <div class="barra">
+          <p><strong id="contador">0</strong> anúncios encontrados</p>
+          <div>
+            <label for="fOrdem">Ordenar por:</label>
+            <select id="fOrdem">
+              <option value="padrao">Mais relevantes</option>
+              <option value="mais-novo">Ano: mais novos</option>
+              <option value="menor-km">Menor quilometragem</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grade" id="grade"></div>
+        <p class="vazio" id="vazio" hidden>Nenhum carro encontrado. Tente limpar os filtros.</p>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

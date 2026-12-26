@@ -1,0 +1,3 @@
+Coloque aqui as fotos dos carros (JPG, PNG ou WEBP).
+Depois, em js/script.js, na lista carrosIniciais, escreva o caminho no campo fotos.
+Exemplo: fotos: ["fotos/argo-1.jpg", "fotos/argo-2.jpg"]

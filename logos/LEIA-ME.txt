@@ -1,0 +1,4 @@
+Coloque aqui os logos das marcas em PNG.
+Nome do arquivo: marca em minusculas, sem acento, com hifen no lugar do espaco.
+Exemplos: volkswagen.png, fiat.png, land-rover.png
+Sem o arquivo, o botao da marca mostra a letra inicial.
